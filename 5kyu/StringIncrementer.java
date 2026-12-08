@@ -32,7 +32,7 @@ public class StringIncrementer {
             // Step 4: Remember the original number length
             int originalLength = number.length();
 
-            // Step 5: Increase the number 
+            // Step 5: Increase the number
             long incremented = Long.parseLong(number) + 1;
 
             // Step 6. Convert the new number to a String
@@ -43,7 +43,7 @@ public class StringIncrementer {
                 newNumber = "0" + newNumber;
             }
 
-            // Step 8: Join the text and new number 
+            // Step 8: Join the text and new number
             return text + number;
         }
 }
